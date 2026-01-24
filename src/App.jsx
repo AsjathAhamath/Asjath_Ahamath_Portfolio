@@ -6,6 +6,7 @@ import EducationSection from "./components/EducationSection";
 import ProjectsSection from "./components/ProjectsSection";
 import SkillsSection from "./components/SkillsSection";
 import EventsSection from "./components/EventsSection";
+import ContactSection from "./components/ContactSection";
 import Footer from "./components/Footer";
 
 function App() {
@@ -18,6 +19,7 @@ function App() {
       <ProjectsSection />
       <SkillsSection />
       <EventsSection />
+      <ContactSection />
       <Footer />
     </div>
   );
