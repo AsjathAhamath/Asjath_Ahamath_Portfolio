@@ -60,7 +60,7 @@ export default function SkillsSection() {
       level: 85,
     },
     {
-      icon: "bi-file-code-fill",
+      icon: "bi-microsoft",
       label: "C#",
       category: "language",
       color: "#68217a",
@@ -81,7 +81,7 @@ export default function SkillsSection() {
       level: 95,
     },
     {
-      icon: "bi-braces",
+      icon: "bi-filetype-tsx",
       label: "TypeScript",
       category: "language",
       color: "#3178c6",
@@ -117,17 +117,17 @@ export default function SkillsSection() {
       level: 90,
     },
     {
-      icon: "bi-node-plus-fill",
+      icon: "bi-filetype-jsx",
       label: "Node.js",
       category: "framework",
       color: "#339933",
       level: 85,
     },
     {
-      icon: "bi-lightning-fill",
+      icon: "bi-lightning-charge-fill",
       label: "Express",
       category: "framework",
-      color: "#000000",
+      color: "#ffffff",
       level: 80,
     },
     {
@@ -146,21 +146,21 @@ export default function SkillsSection() {
       level: 85,
     },
     {
-      icon: "bi-docker",
+      icon: "bi-box-seam-fill",
       label: "Docker",
       category: "tool",
       color: "#2496ed",
       level: 75,
     },
     {
-      icon: "bi-cloud-fill",
+      icon: "bi-cloud-arrow-up-fill",
       label: "AWS",
       category: "tool",
       color: "#ff9900",
       level: 70,
     },
     {
-      icon: "bi-fire",
+      icon: "bi-rocket-takeoff-fill",
       label: "Firebase",
       category: "tool",
       color: "#ffca28",
